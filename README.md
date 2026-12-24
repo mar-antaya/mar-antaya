@@ -6,7 +6,6 @@ Lately I’ve been running AI agents on my own hardware. One question keeps comi
 
 ### Build with me
 
-- **[Evaluate a voice agent](https://marianaantaya.com/voice-agent-evaluation)** — The agent says it moved a meeting. What would you check before giving it a passing score?
 - **[Predict a Formula 1 race](https://github.com/mar-antaya/2027-f1-predictions)** — Can your model beat a forecast that simply uses qualifying order?
 - **[Model tire wear at COTA](https://github.com/mar-antaya/f1-tyre-degradation)** — See how your estimate of tire degradation changes when you adjust for fuel burn.
 
